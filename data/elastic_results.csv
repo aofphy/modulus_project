@@ -1,0 +1,12 @@
+Dopant,Site,K_DFT,K_ML,DeltaK,K_Voigt,K_Reuss,G_VRH,Status
+Pure,---,,102.918,,,,,NOT FOUND
+Mg,Ca1,,102.786,,,,,NOT FOUND
+Sr,Ca1,,104.095,,,,,NOT FOUND
+Ti,Ca2,,106.88,,,,,NOT FOUND
+Sc,Ca2,,104.743,,,,,NOT FOUND
+Fe,Ca2,,103.085,,,,,NOT FOUND
+Zn,Ca1,,101.309,,,,,NOT FOUND
+Al,Ca1,,102.572,,,,,NOT FOUND
+La,Ca1,,103.609,,,,,NOT FOUND
+Cr,Ca2,,106.221,,,,,NOT FOUND
+Zr,Ca2,,106.585,,,,,NOT FOUND

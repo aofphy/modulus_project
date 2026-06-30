@@ -1,0 +1,33 @@
+{
+  "Model Performance": {
+    "Bulk_Modulus": {
+      "R2": 0.9538911062274419,
+      "R2_std": 0.02710279930438103,
+      "CI_lower": 0.881127289981361,
+      "CI_upper": 0.9772234943469329
+    },
+    "Band_Gap": {
+      "R2": 0.8331790177799638,
+      "R2_std": 0.015084762101940666,
+      "CI_lower": 0.8041184686550793,
+      "CI_upper": 0.8599319127591643
+    },
+    "Formation_Energy": {
+      "R2": 0.9511420298524408,
+      "R2_std": 0.006361624057858964,
+      "CI_lower": 0.9368829723674342,
+      "CI_upper": 0.9615382739490423
+    }
+  },
+  "Best_Hyperparameters": {
+    "max_depth": 15,
+    "min_samples_split": 2,
+    "n_estimators": 200
+  },
+  "Top_Dopants": [
+    "Sr",
+    "Mg",
+    "La"
+  ],
+  "Co-doping_Recommendation": "Sr-Mg"
+}
