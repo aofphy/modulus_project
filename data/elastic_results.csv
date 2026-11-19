@@ -1,12 +1,16 @@
-Dopant,Site,K_DFT,K_ML,DeltaK,K_Voigt,K_Reuss,G_VRH,Status
-Pure,---,,102.918,,,,,NOT FOUND
-Mg,Ca1,,102.786,,,,,NOT FOUND
-Sr,Ca1,,104.095,,,,,NOT FOUND
-Ti,Ca2,,106.88,,,,,NOT FOUND
-Sc,Ca2,,104.743,,,,,NOT FOUND
-Fe,Ca2,,103.085,,,,,NOT FOUND
-Zn,Ca1,,101.309,,,,,NOT FOUND
-Al,Ca1,,102.572,,,,,NOT FOUND
-La,Ca1,,103.609,,,,,NOT FOUND
-Cr,Ca2,,106.221,,,,,NOT FOUND
-Zr,Ca2,,106.585,,,,,NOT FOUND
+system,dopant,site,configuration,mu_B,K_ML_GPa,K_DFT_GPa,DeltaK_GPa,G_VRH_GPa,source
+Pure,,,Ca10(PO4)6(OH)2,0,102.9,80.0,-22.9,,Table 6
+Zr,Zr,Ca2,substitution,2,106.6,80.1,-26.5,38.3,Table 6 / Table S6
+Mg,Mg,Ca1,substitution,0,102.8,80.0,-22.8,,Table 6
+Sr,Sr,Ca1,substitution,0,104.1,79.7,-24.4,,Table 6
+Sc,Sc,Ca2,substitution,0.98,104.7,79.6,-25.1,,Table 6
+La,La,Ca2,substitution,1,103.6,77.3,-26.3,,Table 6
+Cr,Cr,Ca2,substitution,4,106.2,77.1,-29.1,,Table 6
+Ti,Ti,Ca2,substitution,2,106.9,75.5,-31.4,37.0,Table 6 / Table S6
+Fe,Fe,Ca2,substitution,4,103.1,75.0,-28.1,,Table 6
+Zn,Zn,Ca2,substitution,0,101.3,74.0,-27.3,,Table 6
+Al,Al,Ca2,substitution,1,102.6,70.6,-32.0,,Table 6
+Ti+V_Ca,Ti,,charge-compensated (Ca vacancy),,,53.4,,31.6,Table S6
+Zr+V_Ca,Zr,,charge-compensated (Ca vacancy),,,73.7,,39.9,Table S6
+Sr-Mg,Sr+Mg,Ca1+Ca1,co-doped (far),,,80.9,,40.6,Section S11
+Sr-Zn,Sr+Zn,Ca1+Ca2,co-doped (mid),,,71.9,,40.0,Section S11

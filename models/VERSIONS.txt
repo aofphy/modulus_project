@@ -1,0 +1,4 @@
+python 3.10.13
+scikit-learn 1.7.2
+matminer 0.9.3
+joblib 1.5.3
